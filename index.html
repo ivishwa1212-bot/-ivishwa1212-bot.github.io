@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,26 +6,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vishwanathan I | MBA, Marketing &amp; Supply Chain</title>
 <meta name="description" content="MBA student in Marketing and Supply Chain Management with FMCG field sales experience at Reckitt.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Vishwanathan I | MBA, Marketing &amp; Supply Chain">
-<meta property="og:description" content="MBA student in Marketing and Supply Chain Management with FMCG field sales experience at Reckitt.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--blue:#007fae;--sky:#00a1da;--navy:#072a4a;--sun:#ffc928;--body:#40546a;--soft:#eef8fc}
+:root {
+  --blue:#007fae;
+  --sky:#00a1da;
+  --navy:#072a4a;
+  --sun:#ffc928;
+  --body:#40546a;
+  --soft:#eef8fc;
+}
+
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--body);line-height:1.7;background:#fff;overflow-x:hidden}
-a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+body{font-family:"Poppins",system-ui,sans-serif;color:var(--body);line-height:1.7;background:#fff;overflow-x:hidden}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 h1,h2,h3{color:var(--navy);line-height:1.2}
 .wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+
 header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 18px rgba(7,42,74,.08)}
-.nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 24px;padding:14px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:14px 0}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy)}
 .brand i{width:18px;height:18px;border-radius:50%;background:var(--sun)}
-nav{display:flex;gap:22px;overflow-x:auto;max-width:100%}
+nav{display:flex;gap:9px 16px;flex-wrap:wrap;max-width:100%}
 nav a{color:var(--navy);font-size:14px;font-weight:500;white-space:nowrap}
+.nav-toggle{display:none;background:var(--soft);color:var(--navy);border:1px solid #b9e2f2;border-radius:10px;font:inherit;padding:8px 14px;cursor:pointer}
+
 .hero{padding:72px 0 96px;background:linear-gradient(105deg,#fff 55%,var(--soft) 55%)}
 .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
 .hero h1{font-size:clamp(34px,6.4vw,68px);font-weight:300;letter-spacing:-1px}
@@ -34,147 +46,812 @@ nav a{color:var(--navy);font-size:14px;font-weight:500;white-space:nowrap}
 .portrait{position:relative;justify-self:center;width:min(320px,100%);aspect-ratio:1}
 .portrait::before{content:"";position:absolute;width:56%;aspect-ratio:1;border-radius:50%;background:var(--sun);top:-18px;right:-18px}
 .portrait img{position:relative;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:50%;border:12px solid var(--sky);background:#fff}
+
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn{padding:12px 24px;border-radius:40px;border:2px solid var(--blue);font-weight:600;font-size:14px}
 .btn:hover{text-decoration:none;background:var(--soft)}
-.btn.primary{background:var(--blue);color:#fff}.btn.primary:hover{background:var(--navy);border-color:var(--navy)}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--navy);border-color:var(--navy)}
+
 .figures{position:relative;z-index:2;margin-top:-48px;background:var(--navy);border-radius:22px;padding:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;color:#cfe6f5;font-size:13px}
 .figures strong{display:block;font-size:34px;line-height:1.3;color:var(--sun)}
+
 section{padding:80px 0;position:relative}
 .tint{background:var(--soft)}
 h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:36px;display:flex;align-items:center;gap:14px}
 h2::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--sun)}
 h3{font-size:18px}
+
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
 .two{grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))}
-.card{background:#fff;border-radius:22px;padding:28px;box-shadow:0 10px 34px rgba(7,42,74,.09);border-bottom:6px solid var(--sky)}
+.card{background:#fff;border-radius:22px;padding:28px;box-shadow:0 10px 34px rgba(7,42,74,.09);border-bottom:6px solid var(--sky);transition:transform .25s}
+.card:hover{transform:translateY(-6px)}
 .grid .card:nth-child(even){border-bottom-color:var(--sun)}
 .meta{font-size:13px;color:#607389;margin:6px 0 14px}
-ul.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-ul.tags li{font-size:12px;border:1px solid #b9e2f2;border-radius:40px;padding:3px 13px;color:var(--navy)}
-.stats{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0 22px}.stat{background:var(--soft);border-radius:16px;padding:14px 24px;font-size:13px}.stat strong{display:block;font-size:28px;color:var(--blue);line-height:1.3}
-ul.points{padding-left:20px;display:grid;gap:8px}li::marker{color:var(--sky)}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags li{font-size:12px;border:1px solid #b9e2f2;border-radius:40px;padding:3px 13px;color:var(--navy)}
+.stats{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0 22px}
+.stat{background:var(--soft);border-radius:16px;padding:14px 24px;font-size:13px}
+.stat strong{display:block;font-size:28px;color:var(--blue);line-height:1.3}
+.points{padding-left:20px;display:grid;gap:8px}
+li::marker{color:var(--sky)}
+
 .route{list-style:none;position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
 .route::before{content:"";position:absolute;left:10px;right:10px;top:13px;border-top:4px dashed var(--sky)}
 .route li{position:relative;padding-top:46px;font-size:14px}
 .route li::before{content:"";position:absolute;top:0;left:0;width:30px;height:30px;border-radius:50%;background:var(--sun);border:6px solid #fff;box-shadow:0 0 0 2px var(--sky)}
 .route b{display:block;color:var(--navy);font-size:16px}
-footer{background:var(--blue);color:#fff;padding:72px 0 30px}
-footer h2,footer a{color:#fff}footer a{text-decoration:underline;overflow-wrap:anywhere}
-.copy{margin-top:36px;font-size:13px;border-top:1px solid rgba(255,255,255,.3);padding-top:18px}
-@media(max-width:850px){.hero{background:#fff;padding:40px 0 80px}.hero .wrap{grid-template-columns:1fr}.portrait{order:-1;width:220px}.figures{grid-template-columns:1fr 1fr;padding:22px}section{padding:56px 0}
-.route{grid-template-columns:1fr}.route::before{left:13px;right:auto;top:0;bottom:30px;border-top:0;border-left:4px dashed var(--sky)}.route li{padding:2px 0 0 48px}}
+.route button{all:unset;cursor:pointer;display:block;width:100%}
+.route button:focus-visible{outline:3px solid var(--navy)}
+.route li.on::before{background:var(--navy);box-shadow:0 0 0 4px var(--sun)}
+.note{margin-top:30px;background:#fff;border-left:6px solid var(--sun);border-radius:14px;padding:20px 24px}
 
 #bar{position:fixed;left:0;top:0;height:4px;width:0;background:var(--sun);z-index:30}
-.ring{--p:88.32;width:170px;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--sky) calc(var(--p)*1%),#dcecf4 0);display:grid;place-items:center}
+.ring{width:170px;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--sky) 88.32%,#dcecf4 0);display:grid;place-items:center}
 .ring div{width:132px;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-content:center;text-align:center;font-size:12px}
 .ring b{font-size:28px;color:var(--navy)}
 .score{display:flex;flex-wrap:wrap;align-items:center;gap:32px;margin:10px 0 24px}
-.route button{all:unset;cursor:pointer;display:block;width:100%}
-.route button:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
-.route li.on::before{background:var(--navy);box-shadow:0 0 0 4px var(--sun)}
-.note{margin-top:30px;background:#fff;border-left:6px solid var(--sun);border-radius:14px;padding:20px 24px}
-.card{transition:transform .25s}.card:hover{transform:translateY(-6px)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
+.document-link{display:inline-block;font-size:14px;font-weight:600;text-decoration:underline}
 
-/* Gallery and small-screen navigation */
-.nav{gap:12px}.nav nav{flex-wrap:wrap;justify-content:flex-end;overflow:visible;gap:9px 16px}.nav-toggle{display:none;font:inherit;font-weight:600;color:var(--navy);background:var(--soft);border:1px solid #b9e2f2;border-radius:10px;padding:8px 14px;cursor:pointer}.document-link{display:inline-block;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .gallery-intro{max-width:700px;margin:-18px 0 28px}
-.gallery-filters{display:none;gap:10px;flex-wrap:wrap;margin-bottom:26px}.js .gallery-filters{display:flex}.gallery-filters button{font:inherit;font-size:14px;font-weight:600;color:var(--navy);background:white;border:1px solid #b9e2f2;border-radius:30px;padding:10px 16px;cursor:pointer}.gallery-filters button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}.gallery-filters span{font-size:11px;margin-left:5px;opacity:.8}
+.gallery-filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.gallery-filters button{font:inherit;font-size:14px;font-weight:600;color:var(--navy);background:white;border:1px solid #b9e2f2;border-radius:30px;padding:10px 16px;cursor:pointer}
+.gallery-filters button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.gallery-item{border-radius:16px;background:white;border:1px solid #d6e6ec;overflow:hidden;box-shadow:0 5px 18px rgba(7,42,74,.07)}.gallery-item[hidden]{display:none}
-.photo-link{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}.photo-link img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}.photo-link:hover img{transform:scale(1.035)}.photo-link:focus-visible{outline:4px solid var(--sun);outline-offset:-4px}.expand-icon{position:absolute;right:10px;bottom:10px;display:grid;place-items:center;width:36px;height:36px;background:var(--navy);color:white;border-radius:50%;font-size:23px}.gallery-item figcaption{padding:14px 16px;font-size:13px}.gallery-item figcaption strong,.gallery-item figcaption span{display:block}.gallery-item figcaption strong{color:var(--navy);line-height:1.4}.gallery-item figcaption span{color:var(--body);font-size:12px;margin-top:4px}
-#viewer{position:fixed;inset:0;background:#061d31;color:white;border:0;padding:16px;width:100%;height:100%;max-width:100%;max-height:100%;margin:0}#viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px}#viewer::backdrop{background:#061d31}body:has(#viewer[open]){overflow:hidden}.viewer-top,.viewer-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 8px}.viewer-bottom a{color:#b6e9ff;text-decoration:underline;white-space:nowrap}.viewer-stage{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;min-height:0;gap:10px}.viewer-stage img{width:100%;height:100%;min-height:0;object-fit:contain}#viewer button{width:44px;height:44px;background:#ffffff19;border:1px solid #ffffff73;border-radius:50%;color:#fff;cursor:pointer;font-size:30px;line-height:1}#viewer button:focus-visible{outline:3px solid var(--sun)}#viewer-count{font-size:14px}.viewer-bottom p{font-size:14px}
-@media(max-width:950px){.nav nav{justify-content:flex-start}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){html{scroll-padding-top:72px}.wrap{width:calc(100% - 30px)}.js .nav-toggle{display:block}.js .nav nav{display:none}.js .nav nav.open{display:flex;width:100%;padding:12px 0;gap:12px 18px;max-height:55vh;overflow:auto}.nav nav a{padding:5px 0}.hero .wrap{gap:26px}.portrait{width:min(205px,80%)}.portrait::before{top:-10px;right:-10px}.hero h1{font-size:clamp(32px,9vw,47px)}.figures{padding:18px;gap:20px 12px}.figures strong{font-size:clamp(23px,7vw,32px)}.card{padding:20px}.score{gap:18px}.stat{padding:12px 15px}.gallery-grid{gap:12px}.gallery-item figcaption{padding:10px}.gallery-filters button{font-size:12px;padding:9px 12px}.viewer-stage{grid-template-columns:32px minmax(0,1fr) 32px;gap:4px}#viewer{padding:9px}#viewer button{width:32px;height:40px;font-size:24px}.viewer-bottom{flex-wrap:wrap}.actions .btn{padding:10px 17px;min-height:44px}}
-@media(max-width:360px){.gallery-grid{grid-template-columns:1fr}.figures{padding:14px}}
-@media(prefers-reduced-motion:reduce){.photo-link img{transition:none}}
+.gallery-item{border-radius:16px;background:white;border:1px solid #d6e6ec;overflow:hidden;box-shadow:0 5px 18px rgba(7,42,74,.07)}
+.gallery-item[hidden]{display:none}
+.photo-link{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
+.photo-link img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}
+.photo-link:hover img{transform:scale(1.035)}
+.expand-icon{position:absolute;right:10px;bottom:10px;display:grid;place-items:center;width:36px;height:36px;background:var(--navy);color:white;border-radius:50%;font-size:23px}
+.gallery-item figcaption{padding:14px 16px;font-size:13px}
+.gallery-item figcaption strong,.gallery-item figcaption span{display:block}
+.gallery-item figcaption strong{color:var(--navy);line-height:1.4}
+.gallery-item figcaption span{font-size:12px;margin-top:4px}
+
+#viewer{position:fixed;inset:0;background:#061d31;color:white;border:0;padding:16px;width:100%;height:100%;max-width:100%;max-height:100%;margin:0}
+#viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px}
+#viewer::backdrop{background:#061d31}
+body:has(#viewer[open]){overflow:hidden}
+.viewer-top,.viewer-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 8px}
+.viewer-bottom a{color:#b6e9ff;text-decoration:underline}
+.viewer-stage{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;min-height:0;gap:10px}
+.viewer-stage img{width:100%;height:100%;min-height:0;object-fit:contain}
+#viewer button{width:44px;height:44px;background:#ffffff19;border:1px solid #ffffff73;border-radius:50%;color:#fff;cursor:pointer;font-size:30px;line-height:1}
+
+footer{background:var(--blue);color:#fff;padding:72px 0 30px}
+footer h2,footer a{color:#fff}
+footer a{text-decoration:underline;overflow-wrap:anywhere}
+.copy{margin-top:36px;font-size:13px;border-top:1px solid rgba(255,255,255,.3);padding-top:18px}
+
+@media(max-width:950px){
+.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:850px){
+.hero{background:#fff;padding:40px 0 80px}
+.hero .wrap{grid-template-columns:1fr}
+.portrait{order:-1;width:220px}
+.figures{grid-template-columns:1fr 1fr;padding:22px}
+section{padding:56px 0}
+.route{grid-template-columns:1fr}
+.route::before{left:13px;right:auto;top:0;bottom:30px;border-top:0;border-left:4px dashed var(--sky)}
+.route li{padding:2px 0 0 48px}
+}
+
+@media(max-width:700px){
+html{scroll-padding-top:72px}
+.wrap{width:calc(100% - 30px)}
+.nav-toggle{display:block}
+nav{display:none}
+nav.open{display:flex;width:100%;padding:12px 0;gap:12px 18px}
+.hero .wrap{gap:26px}
+.portrait{width:min(205px,80%)}
+.portrait::before{top:-10px;right:-10px}
+.hero h1{font-size:clamp(32px,9vw,47px)}
+.figures{padding:18px;gap:20px 12px}
+.figures strong{font-size:clamp(23px,7vw,32px)}
+.card{padding:20px}
+.score{gap:18px}
+.stat{padding:12px 15px}
+.gallery-grid{gap:12px}
+.gallery-item figcaption{padding:10px}
+.gallery-filters button{font-size:12px;padding:9px 12px}
+.viewer-stage{grid-template-columns:32px minmax(0,1fr) 32px;gap:4px}
+#viewer{padding:9px}
+#viewer button{width:32px;height:40px;font-size:24px}
+.viewer-bottom{flex-wrap:wrap}
+.actions .btn{padding:10px 17px;min-height:44px}
+}
+
+@media(max-width:360px){
+.gallery-grid{grid-template-columns:1fr}
+.figures{padding:14px}
+}
+
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.card,.photo-link img{transition:none}
+.card:hover{transform:none}
+}
 </style>
 </head>
+
 <body>
+
 <div id="bar" aria-hidden="true"></div>
-<header><div class="wrap nav"><a class="brand" href="#top"><i></i>Vishwanathan I</a>
-<button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" type="button">Menu ☰</button><nav id="main-nav" aria-label="Main"><a href="#about">About</a><a href="#route">Journey</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#leadership">Leadership</a><a href="#certifications">Certificates</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav></div></header>
+
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top"><i></i>Vishwanathan I</a>
+<button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu ☰</button>
+<nav id="main-nav" aria-label="Main navigation">
+<a href="#about">About</a>
+<a href="#route">Journey</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#leadership">Leadership</a>
+<a href="#certifications">Certificates</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
 <main id="top">
-<div class="hero"><div class="wrap"><div>
+
+<div class="hero">
+<div class="wrap">
+<div>
 <h1>I am<b>Vishwanathan I</b></h1>
 <p class="role">MBA · Marketing &amp; Supply Chain Management</p>
 <p class="lead">I learn markets on the ground: retailer by retailer, outlet by outlet, from field sales at Reckitt to research across 180 stores.</p>
-<div class="actions"><a class="btn primary" href="resume.pdf" target="_blank" rel="noopener">View resume</a><a class="btn" href="https://www.linkedin.com/in/vishwanathan-i-6753ab36b/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="mailto:25pba115vishwanathani@jim.ac.in">Email me</a></div>
-</div><div class="portrait"><img src="profile.jpg" width="150" height="187" alt="Portrait of Vishwanathan I"></div></div></div>
-<div class="wrap figures"><div><strong>88.32%</strong>of sales target achieved at Reckitt</div><div><strong data-count="180">180</strong>retail outlets studied</div><div><strong data-count="67">67</strong>members in the Go Green Club I lead</div><div><strong data-count="334">334</strong>JIMSPIRE participants, up from 189</div></div>
-<section id="about"><div class="wrap"><h2>About</h2><p style="max-width:760px">I am pursuing an MBA in Marketing and Supply Chain Management at St. Joseph's Institute of Management (2025 – 2027). My interests are FMCG sales, business development, analytics, consumer behaviour and sustainable business. I am open to opportunities in marketing, sales and supply chain.</p></div></section>
-<section id="route" class="tint"><div class="wrap"><h2>My beat route</h2><ol class="route"><li><button type="button" data-note="Where my grounding in commerce and business began." aria-pressed="false"><b>B.Com.</b>St. Joseph's College, Tiruchirappalli<br><small>2022 – 2025</small></button></li><li><button type="button" data-note="I chose Marketing and Supply Chain Management as my specialisation." aria-pressed="false"><b>MBA begins</b>St. Joseph's Institute of Management<br><small>2025</small></button></li><li><button type="button" data-note="With a team of three, I studied what triggers unplanned purchases." aria-pressed="false"><b>Consumer study</b>Impulse buying behaviour<br><small>Jan – Mar 2026</small></button></li><li class="on"><button type="button" data-note="Outlet visits, beat planning, KYC enrollment and new outlet development." aria-pressed="true"><b>Reckitt</b>FMCG field sales, Chennai South<br><small>2026</small></button></li><li><button type="button" data-note="I studied 180 retail outlets to find what makes a visit productive." aria-pressed="false"><b>Outlet research</b>Sales force effectiveness<br><small>Jun – Aug 2026</small></button></li></ol><p class="note" id="note" aria-live="polite">Outlet visits, beat planning, KYC enrollment and new outlet development.</p></div></section>
-<section id="experience"><div class="wrap"><h2>Experience</h2><article class="card">
-<h3>FMCG Sales Intern · Reckitt Benckiser (India) Pvt. Ltd.</h3><p class="meta">2026 · Chennai South</p>
-<div class="score"><div class="ring" role="img" aria-label="88.32 percent of target achieved"><div><b>88.32%</b>of target</div></div><div class="stats"><div class="stat"><strong>₹8.92L</strong>Sales delivered</div><div class="stat"><strong>₹10.10L</strong>Sales target</div></div></div>
-<ul class="points"><li>Managed outlet visits, beat planning and retailer engagement to support daily sales operations and market coverage.</li><li>Evaluated outlets for KYC enrollment, identified eligible retailers and resolved documentation and data issues.</li><li>Supported the creation of new outlets.</li><li>Worked with the sales team to improve outlet productivity and sales force effectiveness.</li></ul>
-<div class="actions"><a class="btn" href="assets/certificates/reckitt-internship.pdf" target="_blank" rel="noopener">Internship certificate ↗</a><a class="btn" href="#gallery" data-jump="internship">Internship photos ↓</a></div></article></div></section>
-<section id="projects" class="tint"><div class="wrap"><h2>Projects</h2><div class="grid two"><article class="card"><h3>Sales Force Effectiveness and Outlet Visit Productivity</h3><p class="meta">Jun – Aug 2026 · Mentor: Dr. T. Edwin Premkumar</p><p>Field study in the FMCG sector using primary data from 180 retail outlets, gathered through structured questionnaires and analysed with statistical tools to identify drivers of outlet productivity and sales performance.</p><ul class="tags"><li>Survey research</li><li>Retail management</li><li>FMCG</li></ul></article><article class="card"><h3>Factors Influencing Impulse Buying Behaviour</h3><p class="meta">Jan – Mar 2026 · Team of 3 · Mentor: Dr. R. Kanthiah Alias Deepak</p><p>Survey-based study of purchase triggers, preferences and shopping patterns behind unplanned purchases, and what they mean for consumer marketing strategy.</p><ul class="tags"><li>Consumer behaviour</li><li>Marketing</li></ul></article><article class="card"><h3>Generative AI and Business Analytics</h3><p class="meta">Academic project</p><p>Explores how generative AI and analytics can improve business performance and decision-making.</p><ul class="tags"><li>Generative AI</li><li>Business analytics</li></ul></article><article class="card"><h3>Sustainable Business and Go Green Activities</h3><p class="meta">Campus initiative</p><p>Practical sustainability activities connected with environmental awareness and the Sustainable Development Goals.</p><ul class="tags"><li>SDGs</li><li>Sustainability</li></ul></article></div></div></section>
-<section id="education"><div class="wrap"><h2>Education</h2><div class="grid">
-<div class="card"><h3>MBA, Marketing &amp; Supply Chain Management</h3><p class="meta">2025 – 2027</p><p>St. Joseph's Institute of Management (JIM)</p></div>
-<div class="card"><h3>B.Com., General</h3><p class="meta">2022 – 2025</p><p>St. Joseph's College (Autonomous), Tiruchirappalli</p></div></div></div></section>
-<section id="skills" class="tint"><div class="wrap"><h2>Skills</h2><div class="grid two"><div class="card"><h3>Sales and market execution</h3><ul class="tags"><li>FMCG field sales</li><li>Beat planning</li><li>Outlet visit planning</li><li>New outlet development</li><li>KYC enrollment</li><li>Retailer engagement</li></ul></div><div class="card"><h3>Marketing and supply chain</h3><ul class="tags"><li>Market analysis</li><li>Product promotion</li><li>Customer relationship management</li><li>Supply chain management</li><li>Business development</li></ul></div><div class="card"><h3>Tools and analysis</h3><ul class="tags"><li>Excel</li><li>Power BI</li><li>Business analytics</li><li>Survey research</li></ul></div><div class="card"><h3>People</h3><ul class="tags"><li>Communication</li><li>Teamwork</li><li>Leadership</li><li>Presentation</li><li>Sales team coordination</li></ul></div></div></div></section>
-<section id="leadership"><div class="wrap"><h2>Leadership</h2><div class="grid">
-<div class="card"><h3>President, Go Green Club</h3><p class="meta">JIM</p><p>Lead a 67-member club, organising tree plantation, recycling and environmental awareness activities on campus.</p></div>
-<div class="card"><h3>Marketing Coordinator, JIMSPIRE 2025</h3><p class="meta">Inter-college competition</p><p>Planned and ran promotion. Student participation rose from 189 to 334, and participating colleges from 20 to 22.</p></div>
-<div class="card"><h3>House Captain, JIMINSIA</h3><p class="meta">First year</p><p>Supported teamwork and collaboration between first- and second-year students.</p></div></div><div class="actions"><a class="btn" href="#gallery" data-jump="campus">College &amp; leadership photos ↓</a></div></div></section>
-<section id="certifications" class="tint"><div class="wrap"><h2>Certifications</h2><div class="grid"><div class="card"><h3>Customer Relationship Management</h3><p class="meta">NPTEL</p><a class="document-link" href="assets/certificates/crm.pdf" target="_blank" rel="noopener">View certificate ↗</a></div><div class="card"><h3>Power BI for Beginners</h3><p class="meta">Simplilearn</p></div><div class="card"><h3>Digital Marketing</h3><p class="meta">HP LIFE</p></div><div class="card"><h3>Reckitt internship completion</h3><p class="meta">Reckitt Benckiser (India) Pvt. Ltd.</p><a class="document-link" href="assets/certificates/reckitt-internship.pdf" target="_blank" rel="noopener">View certificate ↗</a></div></div></div></section>
-<section id="gallery"><div class="wrap">
-<h2>Photo gallery</h2><p class="gallery-intro">A collection of moments from my field sales journey, campus activities and life with friends. Select any photo to see it in full size.</p>
+
+<div class="actions">
+<a class="btn primary" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+<a class="btn" href="https://www.linkedin.com/in/vishwanathan-i-6753ab36b/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="mailto:25pba115vishwanathani@jim.ac.in">Email Me</a>
+</div>
+</div>
+
+<div class="portrait">
+<img src="profile.jpg" alt="Vishwanathan I">
+</div>
+</div>
+</div>
+
+<div class="wrap figures">
+<div><strong>88.32%</strong>Sales target achieved at Reckitt</div>
+<div><strong data-count="180">180</strong>Retail outlets studied</div>
+<div><strong data-count="67">67</strong>Go Green Club members</div>
+<div><strong data-count="334">334</strong>JIMSPIRE participants, up from 189</div>
+</div>
+
+<section id="about">
+<div class="wrap">
+<h2>About Me</h2>
+<p style="max-width:760px">
+I am pursuing an MBA in Marketing and Supply Chain Management at St. Joseph's Institute of Management (2025 – 2027). My interests are FMCG sales, business development, analytics, consumer behaviour and sustainable business. I am open to opportunities in marketing, sales and supply chain management.
+</p>
+</div>
+</section>
+
+<section id="route" class="tint">
+<div class="wrap">
+<h2>My Beat Route</h2>
+
+<ol class="route">
+
+<li>
+<button type="button" aria-pressed="false" data-note="Where my grounding in commerce and business began.">
+<b>B.Com.</b>
+St. Joseph's College, Tiruchirappalli
+<br><small>2022 – 2025</small>
+</button>
+</li>
+
+<li>
+<button type="button" aria-pressed="false" data-note="I chose Marketing and Supply Chain Management as my specialisation.">
+<b>MBA Begins</b>
+St. Joseph's Institute of Management
+<br><small>2025</small>
+</button>
+</li>
+
+<li>
+<button type="button" aria-pressed="false" data-note="With a team of three, I studied what triggers unplanned purchases.">
+<b>Consumer Study</b>
+Impulse buying behaviour
+<br><small>Jan – Mar 2026</small>
+</button>
+</li>
+
+<li class="on">
+<button type="button" aria-pressed="true" data-note="Outlet visits, beat planning, KYC enrollment and new outlet development.">
+<b>Reckitt</b>
+FMCG field sales, Chennai South
+<br><small>2026</small>
+</button>
+</li>
+
+<li>
+<button type="button" aria-pressed="false" data-note="I studied 180 retail outlets to understand what makes a visit productive.">
+<b>Outlet Research</b>
+Sales force effectiveness
+<br><small>Jun – Aug 2026</small>
+</button>
+</li>
+
+</ol>
+
+<p class="note" id="note" aria-live="polite">
+Outlet visits, beat planning, KYC enrollment and new outlet development.
+</p>
+</div>
+</section>
+
+<section id="experience">
+<div class="wrap">
+<h2>Experience</h2>
+
+<article class="card">
+<h3>FMCG Sales Intern · Reckitt Benckiser (India) Pvt. Ltd.</h3>
+<p class="meta">2026 · Chennai South</p>
+
+<div class="score">
+<div class="ring" role="img" aria-label="88.32 percent of sales target achieved">
+<div><b>88.32%</b>of target</div>
+</div>
+
+<div class="stats">
+<div class="stat"><strong>₹8.92L</strong>Sales delivered</div>
+<div class="stat"><strong>₹10.10L</strong>Sales target</div>
+</div>
+</div>
+
+<ul class="points">
+<li>Managed outlet visits, beat planning and retailer engagement.</li>
+<li>Evaluated outlets for KYC enrollment and resolved documentation issues.</li>
+<li>Supported new outlet development and market coverage.</li>
+<li>Worked with the sales team to improve outlet productivity and sales force effectiveness.</li>
+</ul>
+
+<div class="actions">
+<a class="btn" href="reckitt-internship.pdf" target="_blank" rel="noopener">Internship Certificate ↗</a>
+<a class="btn" href="#gallery" data-jump="internship">Internship Photos ↓</a>
+</div>
+</article>
+</div>
+</section>
+
+<section id="projects" class="tint">
+<div class="wrap">
+<h2>Projects</h2>
+<div class="grid two">
+
+<article class="card">
+<h3>Sales Force Effectiveness and Outlet Visit Productivity</h3>
+<p class="meta">Jun – Aug 2026 · Mentor: Dr. T. Edwin Premkumar</p>
+<p>Field study in the FMCG sector using primary data from 180 retail outlets through structured questionnaires and statistical analysis to identify drivers of outlet productivity and sales performance.</p>
+<ul class="tags">
+<li>Survey Research</li>
+<li>Retail Management</li>
+<li>FMCG</li>
+</ul>
+</article>
+
+<article class="card">
+<h3>Factors Influencing Impulse Buying Behaviour</h3>
+<p class="meta">Jan – Mar 2026 · Team of 3 · Mentor: Dr. R. Kanthiah Alias Deepak</p>
+<p>Survey-based study of purchase triggers, preferences and shopping patterns behind unplanned purchases.</p>
+<ul class="tags">
+<li>Consumer Behaviour</li>
+<li>Marketing</li>
+</ul>
+</article>
+
+<article class="card">
+<h3>Generative AI and Business Analytics</h3>
+<p class="meta">Academic Project</p>
+<p>Explores how generative AI and analytics can improve business performance and decision-making.</p>
+<ul class="tags">
+<li>Generative AI</li>
+<li>Business Analytics</li>
+</ul>
+</article>
+
+<article class="card">
+<h3>Sustainable Business and Go Green Activities</h3>
+<p class="meta">Campus Initiative</p>
+<p>Practical sustainability activities connected with environmental awareness and the Sustainable Development Goals.</p>
+<ul class="tags">
+<li>SDGs</li>
+<li>Sustainability</li>
+</ul>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="wrap">
+<h2>Education</h2>
+<div class="grid">
+
+<div class="card">
+<h3>MBA, Marketing &amp; Supply Chain Management</h3>
+<p class="meta">2025 – 2027</p>
+<p>St. Joseph's Institute of Management (JIM)</p>
+</div>
+
+<div class="card">
+<h3>B.Com., General</h3>
+<p class="meta">2022 – 2025</p>
+<p>St. Joseph's College (Autonomous), Tiruchirappalli</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="skills" class="tint">
+<div class="wrap">
+<h2>Skills</h2>
+<div class="grid two">
+
+<div class="card">
+<h3>Sales and Market Execution</h3>
+<ul class="tags">
+<li>FMCG Field Sales</li>
+<li>Beat Planning</li>
+<li>Outlet Visit Planning</li>
+<li>New Outlet Development</li>
+<li>KYC Enrollment</li>
+<li>Retailer Engagement</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Marketing and Supply Chain</h3>
+<ul class="tags">
+<li>Market Analysis</li>
+<li>Product Promotion</li>
+<li>Customer Relationship Management</li>
+<li>Supply Chain Management</li>
+<li>Business Development</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Tools and Analysis</h3>
+<ul class="tags">
+<li>Excel</li>
+<li>Power BI</li>
+<li>Business Analytics</li>
+<li>Survey Research</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>People Skills</h3>
+<ul class="tags">
+<li>Communication</li>
+<li>Teamwork</li>
+<li>Leadership</li>
+<li>Presentation</li>
+<li>Sales Team Coordination</li>
+<li>Resilience</li>
+<li>Patience</li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="leadership">
+<div class="wrap">
+<h2>Leadership</h2>
+<div class="grid">
+
+<div class="card">
+<h3>President, Go Green Club</h3>
+<p class="meta">JIM</p>
+<p>Lead a 67-member club, organising tree plantation, recycling and environmental awareness activities on campus.</p>
+</div>
+
+<div class="card">
+<h3>Marketing Coordinator, JIMSPIRE 2025</h3>
+<p class="meta">Inter-college Competition</p>
+<p>Planned and ran promotional activities. Student participation rose from 189 to 334 and participating colleges increased from 20 to 22.</p>
+</div>
+
+<div class="card">
+<h3>House Captain, JIMINSIA</h3>
+<p class="meta">First Year</p>
+<p>Supported teamwork and collaboration between first- and second-year students.</p>
+</div>
+
+</div>
+
+<div class="actions">
+<a class="btn" href="#gallery" data-jump="campus">College &amp; Leadership Photos ↓</a>
+</div>
+</div>
+</section>
+
+<section id="certifications" class="tint">
+<div class="wrap">
+<h2>Certifications</h2>
+<div class="grid">
+
+<div class="card">
+<h3>Customer Relationship Management</h3>
+<p class="meta">NPTEL</p>
+<a class="document-link" href="crm.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+</div>
+
+<div class="card">
+<h3>Power BI for Beginners</h3>
+<p class="meta">Simplilearn</p>
+</div>
+
+<div class="card">
+<h3>Digital Marketing</h3>
+<p class="meta">HP LIFE</p>
+</div>
+
+<div class="card">
+<h3>Reckitt Internship Completion</h3>
+<p class="meta">Reckitt Benckiser (India) Pvt. Ltd.</p>
+<a class="document-link" href="reckitt-internship.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap">
+<h2>Photo Gallery</h2>
+<p class="gallery-intro">A collection of moments from my internship, leadership journey, campus activities and life with friends.</p>
+
 <div class="gallery-filters" role="group" aria-label="Filter photos">
-<button type="button" data-filter="all" aria-pressed="true">All photos <span>20</span></button>
-<button type="button" data-filter="internship" aria-pressed="false">Internship <span>9</span></button>
-<button type="button" data-filter="campus" aria-pressed="false">College &amp; leadership <span>8</span></button>
-<button type="button" data-filter="moments" aria-pressed="false">Personal moments <span>3</span></button>
-</div><div class="gallery-grid"><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-01.jpg" data-caption="Retail outlet visit" aria-label="Open photo: Retail outlet visit"><img src="assets/photos/internship-01.jpg" alt="Retail outlet visit" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Retail outlet visit</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-02.jpg" data-caption="Chennai retail market" aria-label="Open photo: Chennai retail market"><img src="assets/photos/internship-02.jpg" alt="Chennai retail market" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Chennai retail market</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-03.jpg" data-caption="Retailer engagement" aria-label="Open photo: Retailer engagement"><img src="assets/photos/internship-03.jpg" alt="Retailer engagement" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Retailer engagement</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-04.jpg" data-caption="Field sales outlet visit" aria-label="Open photo: Field sales outlet visit"><img src="assets/photos/internship-04.jpg" alt="Field sales outlet visit" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Field sales outlet visit</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-05.jpg" data-caption="Team photo during internship" aria-label="Open photo: Team photo during internship"><img src="assets/photos/internship-05.jpg" alt="Team photo during internship" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Team photo during internship</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-06.jpg" data-caption="Harpic shelf display" aria-label="Open photo: Harpic shelf display"><img src="assets/photos/internship-06.jpg" alt="Harpic shelf display" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Harpic shelf display</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-07.jpg" data-caption="Harpic product range" aria-label="Open photo: Harpic product range"><img src="assets/photos/internship-07.jpg" alt="Harpic product range" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Harpic product range</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-08.jpg" data-caption="Cleaning product range" aria-label="Open photo: Cleaning product range"><img src="assets/photos/internship-08.jpg" alt="Cleaning product range" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Cleaning product range</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="internship"><a class="photo-link" href="assets/photos/internship-09.jpg" data-caption="Internship team" aria-label="Open photo: Internship team"><img src="assets/photos/internship-09.jpg" alt="Internship team" width="1600" height="902" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Internship team</strong><span>Internship</span></figcaption></figure><figure class="gallery-item" data-group="campus"><a class="photo-link" href="assets/photos/campus-01.jpg" data-caption="JIM group photo" aria-label="Open photo: JIM group photo"><img src="assets/photos/campus-01.jpg" alt="JIM group photo" width="1600" height="1067" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>JIM group photo</strong><span>College &amp; leadership</span></figcaption></figure><figure class="gallery-item" data-group="campus"><a class="photo-link" href="assets/photos/campus-02.jpg" data-caption="Campus inauguration" aria-label="Open photo: Campus inauguration"><img src="assets/photos/campus-02.jpg" alt="Campus inauguration" width="1600" height="1067" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Campus inauguration</strong><span>College &amp; leadership</span></figcaption></figure><figure class="gallery-item" data-group="campus"><a class="photo-link" href="assets/photos/campus-03.jpg" data-caption="Campus event preparation" aria-label="Open photo: Campus event preparation"><img src="assets/photos/campus-03.jpg" alt="Campus event preparation" width="1600" height="1067" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Campus event preparation</strong><span>College &amp; leadership</span></figcaption></figure><figure class="gallery-item" data-group="campus"><a class="photo-link" href="assets/photos/campus-04.jpg" data-caption="Campus programme" aria-label="Open photo: Campus programme"><img src="assets/photos/campus-04.jpg" alt="Campus programme" width="1600" height="1067" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Campus programme</strong><span>College &amp; leadership</span></figcaption></figure><figure class="gallery-item" data-group="campus"><a class="photo-link" href="assets/photos/campus-05.jpg" data-caption="Campus programme" aria-label="Open photo: Campus programme"><img src="assets/photos/campus-05.jpg" alt="Campus programme" width="1600" height="1067" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Campus programme</strong><span>College &amp; leadership</span></figcaption></figure><figure class="gallery-item" data-group="campus"><a class="photo-link" href="assets/photos/campus-06.jpg" data-caption="Campus programme" aria-label="Open photo: Campus programme"><img src="assets/photos/campus-06.jpg" alt="Campus programme" width="1600" height="1067" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Campus programme</strong><span>College &amp; leadership</span></figcaption></figure><figure class="gallery-item" data-group="campus"><a class="photo-link" href="assets/photos/campus-07.jpg" data-caption="Campus programme" aria-label="Open photo: Campus programme"><img src="assets/photos/campus-07.jpg" alt="Campus programme" width="1600" height="1067" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Campus programme</strong><span>College &amp; leadership</span></figcaption></figure><figure class="gallery-item" data-group="campus"><a class="photo-link" href="assets/photos/campus-08.jpg" data-caption="JIMSPIRE event coordination" aria-label="Open photo: JIMSPIRE event coordination"><img src="assets/photos/campus-08.jpg" alt="JIMSPIRE event coordination" width="1600" height="1067" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>JIMSPIRE event coordination</strong><span>College &amp; leadership</span></figcaption></figure><figure class="gallery-item" data-group="moments"><a class="photo-link" href="assets/photos/moments-01.jpg" data-caption="Time with friends" aria-label="Open photo: Time with friends"><img src="assets/photos/moments-01.jpg" alt="Time with friends" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Time with friends</strong><span>Personal moments</span></figcaption></figure><figure class="gallery-item" data-group="moments"><a class="photo-link" href="assets/photos/moments-02.jpg" data-caption="A moment with friends" aria-label="Open photo: A moment with friends"><img src="assets/photos/moments-02.jpg" alt="A moment with friends" width="1600" height="1200" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>A moment with friends</strong><span>Personal moments</span></figcaption></figure><figure class="gallery-item" data-group="moments"><a class="photo-link" href="assets/photos/moments-03.jpg" data-caption="Friends together" aria-label="Open photo: Friends together"><img src="assets/photos/moments-03.jpg" alt="Friends together" width="1600" height="900" loading="lazy" decoding="async"><span class="expand-icon" aria-hidden="true">⤢</span></a><figcaption><strong>Friends together</strong><span>Personal moments</span></figcaption></figure></div></div></section>
-<dialog id="viewer" aria-label="Photo viewer"><div class="viewer-top"><p id="viewer-count" aria-live="polite"></p><button type="button" id="viewer-close" aria-label="Close photo viewer">×</button></div><div class="viewer-stage"><button type="button" id="viewer-prev" aria-label="Previous photo">‹</button><img id="viewer-image" alt=""><button type="button" id="viewer-next" aria-label="Next photo">›</button></div><div class="viewer-bottom"><p id="viewer-caption"></p><a id="viewer-original" target="_blank" rel="noopener">Open full image ↗</a></div></dialog>
+
+<button type="button" data-filter="all" aria-pressed="true">
+All Photos (20)
+</button>
+
+<button type="button" data-filter="internship" aria-pressed="false">
+Internship (9)
+</button>
+
+<button type="button" data-filter="campus" aria-pressed="false">
+College &amp; Leadership (8)
+</button>
+
+<button type="button" data-filter="moments" aria-pressed="false">
+Personal Moments (3)
+</button>
+
+</div>
+
+<div class="gallery-grid" id="gallery-grid"></div>
+
+</div>
+</section>
+
+<dialog id="viewer" aria-label="Photo viewer">
+
+<div class="viewer-top">
+<p id="viewer-count" aria-live="polite"></p>
+<button type="button" id="viewer-close" aria-label="Close photo viewer">×</button>
+</div>
+
+<div class="viewer-stage">
+<button type="button" id="viewer-prev" aria-label="Previous photo">‹</button>
+<img id="viewer-image" alt="">
+<button type="button" id="viewer-next" aria-label="Next photo">›</button>
+</div>
+
+<div class="viewer-bottom">
+<p id="viewer-caption"></p>
+<a id="viewer-original" target="_blank" rel="noopener">Open full image ↗</a>
+</div>
+
+</dialog>
+
 </main>
-<footer id="contact"><div class="wrap"><h2>Contact</h2>
-<p>Email: <a href="mailto:25pba115vishwanathani@jim.ac.in">25pba115vishwanathani@jim.ac.in</a></p>
-<p>LinkedIn: <a href="https://www.linkedin.com/in/vishwanathan-i-6753ab36b/" target="_blank" rel="noopener">linkedin.com/in/vishwanathan-i-6753ab36b</a></p>
+
+<footer id="contact">
+<div class="wrap">
+<h2>Contact</h2>
+
+<p>Email:
+<a href="mailto:25pba115vishwanathani@jim.ac.in">
+25pba115vishwanathani@jim.ac.in
+</a>
+</p>
+
+<p>LinkedIn:
+<a href="https://www.linkedin.com/in/vishwanathan-i-6753ab36b/" target="_blank" rel="noopener">
+Vishwanathan I
+</a>
+</p>
+
 <p>Location: Tamil Nadu, India</p>
-<p class="copy">© 2026 Vishwanathan I</p></div></footer>
+<p class="copy">© 2026 Vishwanathan I</p>
+</div>
+</footer>
+
 <script>
-const bar=document.getElementById("bar");
-addEventListener("scroll",()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/((h.scrollHeight-h.clientHeight)||1)*100)+"%"},{passive:true});
-document.querySelectorAll(".route button").forEach(btn=>btn.addEventListener("click",()=>{
-  document.querySelectorAll(".route li").forEach(li=>{li.classList.remove("on");li.firstElementChild.setAttribute("aria-pressed","false")});
-  btn.parentElement.classList.add("on");btn.setAttribute("aria-pressed","true");
-  document.getElementById("note").textContent=btn.dataset.note;
-}));
+
+// Scroll progress
+
+const bar = document.getElementById("bar");
+
+window.addEventListener("scroll", function(){
+const h = document.documentElement;
+bar.style.width =
+(h.scrollTop / ((h.scrollHeight-h.clientHeight)||1)*100) + "%";
+}, {passive:true});
+
+
+// Career journey
+
+document.querySelectorAll(".route button").forEach(btn => {
+btn.addEventListener("click", function(){
+
+document.querySelectorAll(".route li").forEach(li => {
+li.classList.remove("on");
+li.firstElementChild.setAttribute("aria-pressed","false");
+});
+
+btn.parentElement.classList.add("on");
+btn.setAttribute("aria-pressed","true");
+document.getElementById("note").textContent = btn.dataset.note;
+
+});
+});
+
+
+// Animated achievements
+
 if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
-  document.querySelectorAll("[data-count]").forEach(el=>{const end=+el.dataset.count;let start;
-    requestAnimationFrame(function step(t){start??=t;const p=Math.min((t-start)/1200,1);el.textContent=Math.round(end*p);if(p<1)requestAnimationFrame(step)})});
+
+document.querySelectorAll("[data-count]").forEach(el => {
+
+const end = Number(el.dataset.count);
+let start;
+
+requestAnimationFrame(function step(t){
+start ??= t;
+const progress = Math.min((t-start)/1200,1);
+el.textContent = Math.round(end*progress);
+
+if(progress<1){
+requestAnimationFrame(step);
+}
+});
+
+});
+
 }
 
-document.documentElement.classList.add('js');
-const navToggle=document.getElementById('nav-toggle'), navList=document.getElementById('main-nav');
-navToggle.addEventListener('click',()=>{const opened=navList.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(opened));});
-navList.addEventListener('click',e=>{if(e.target.closest('a')){navList.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}});
-const filters=[...document.querySelectorAll('[data-filter]')], photos=[...document.querySelectorAll('.gallery-item')];
-const dialog=document.getElementById('viewer'), display=document.getElementById('viewer-image'), caption=document.getElementById('viewer-caption'), counter=document.getElementById('viewer-count'), original=document.getElementById('viewer-original');
-let activePhotos=[], current=0, returnFocus;
+
+// Mobile navigation
+
+const navToggle = document.getElementById("nav-toggle");
+const navList = document.getElementById("main-nav");
+
+navToggle.addEventListener("click", function(){
+const opened = navList.classList.toggle("open");
+navToggle.setAttribute("aria-expanded", String(opened));
+});
+
+navList.addEventListener("click", function(e){
+if(e.target.closest("a")){
+navList.classList.remove("open");
+navToggle.setAttribute("aria-expanded","false");
+}
+});
+
+
+// Photo Gallery
+
+const galleryData = [
+
+{
+group:"internship",
+label:"Reckitt Internship",
+captions:[
+"Retail outlet visit",
+"Chennai retail market",
+"Retailer engagement",
+"Field sales outlet visit",
+"Internship team",
+"Harpic shelf display",
+"Harpic product range",
+"Cleaning product range",
+"Internship team photo"
+]
+},
+
+{
+group:"campus",
+label:"College & Leadership",
+captions:[
+"JIM group photo",
+"Campus inauguration",
+"Campus event preparation",
+"Campus programme",
+"Campus programme",
+"Campus programme",
+"Campus programme",
+"JIMSPIRE event coordination"
+]
+},
+
+{
+group:"moments",
+label:"Personal Moments",
+captions:[
+"Time with friends",
+"A moment with friends",
+"Friends together"
+]
+}
+
+];
+
+const galleryGrid = document.getElementById("gallery-grid");
+
+galleryData.forEach(category => {
+
+category.captions.forEach((caption,index) => {
+
+const file = category.group + "-" +
+String(index+1).padStart(2,"0") + ".jpg";
+
+const figure = document.createElement("figure");
+
+figure.className = "gallery-item";
+figure.dataset.group = category.group;
+
+figure.innerHTML = `
+<a class="photo-link" href="${file}" data-caption="${caption}" aria-label="Open photo: ${caption}">
+<img src="${file}" alt="${caption}" loading="lazy" decoding="async">
+<span class="expand-icon" aria-hidden="true">⤢</span>
+</a>
+
+<figcaption>
+<strong>${caption}</strong>
+<span>${category.label}</span>
+</figcaption>
+`;
+
+galleryGrid.appendChild(figure);
+
+});
+
+});
+
+
+const filters = [...document.querySelectorAll("[data-filter]")];
+const photos = [...document.querySelectorAll(".gallery-item")];
+
 function filterPhotos(group){
- filters.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===group)));
- photos.forEach(p=>p.hidden=group!=='all'&&p.dataset.group!==group);
+
+filters.forEach(button => {
+button.setAttribute("aria-pressed",
+String(button.dataset.filter === group));
+});
+
+photos.forEach(photo => {
+photo.hidden =
+group !== "all" && photo.dataset.group !== group;
+});
+
 }
-filters.forEach(b=>b.addEventListener('click',()=>filterPhotos(b.dataset.filter)));
-document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>filterPhotos(a.dataset.jump)));
+
+filters.forEach(button => {
+button.addEventListener("click",function(){
+filterPhotos(button.dataset.filter);
+});
+});
+
+document.querySelectorAll("[data-jump]").forEach(link => {
+link.addEventListener("click",function(){
+filterPhotos(link.dataset.jump);
+});
+});
+
+
+// Full-screen photo viewer
+
+const dialog = document.getElementById("viewer");
+const viewerImage = document.getElementById("viewer-image");
+const viewerCaption = document.getElementById("viewer-caption");
+const viewerCount = document.getElementById("viewer-count");
+const originalLink = document.getElementById("viewer-original");
+
+let activePhotos = [];
+let currentPhoto = 0;
+let returnFocus;
+
 function showPhoto(index){
- current=(index+activePhotos.length)%activePhotos.length;
- const link=activePhotos[current].querySelector('a'); display.src=link.href;display.alt=link.dataset.caption;caption.textContent=link.dataset.caption;counter.textContent=(current+1)+' / '+activePhotos.length;original.href=link.href;
- document.getElementById('viewer-prev').disabled=activePhotos.length===1;document.getElementById('viewer-next').disabled=activePhotos.length===1;
+
+if(!activePhotos.length)return;
+
+currentPhoto = (index+activePhotos.length) %
+activePhotos.length;
+
+const link = activePhotos[currentPhoto].querySelector("a");
+
+viewerImage.src = link.href;
+viewerImage.alt = link.dataset.caption;
+viewerCaption.textContent = link.dataset.caption;
+
+viewerCount.textContent =
+(currentPhoto+1) + " / " + activePhotos.length;
+
+originalLink.href = link.href;
+
 }
-photos.forEach(photo=>photo.querySelector('a').addEventListener('click',e=>{
- if(!dialog.showModal)return;
- e.preventDefault();returnFocus=e.currentTarget;activePhotos=photos.filter(p=>!p.hidden);showPhoto(activePhotos.indexOf(photo));dialog.showModal();document.getElementById('viewer-close').focus();
-}));
-document.getElementById('viewer-close').addEventListener('click',()=>dialog.close());
-document.getElementById('viewer-prev').addEventListener('click',()=>showPhoto(current-1));
-document.getElementById('viewer-next').addEventListener('click',()=>showPhoto(current+1));
-dialog.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();showPhoto(current+1)}else if(e.key==='ArrowLeft'){e.preventDefault();showPhoto(current-1)}});
-dialog.addEventListener('close',()=>{display.removeAttribute('src');returnFocus?.focus()});
+
+photos.forEach(photo => {
+
+photo.querySelector("a").addEventListener("click",function(e){
+
+if(!dialog.showModal)return;
+
+e.preventDefault();
+
+returnFocus = e.currentTarget;
+
+activePhotos = photos.filter(p => !p.hidden);
+
+showPhoto(activePhotos.indexOf(photo));
+
+dialog.showModal();
+document.getElementById("viewer-close").focus();
+
+});
+
+});
+
+document.getElementById("viewer-close")
+.addEventListener("click",()=>dialog.close());
+
+document.getElementById("viewer-prev")
+.addEventListener("click",()=>showPhoto(currentPhoto-1));
+
+document.getElementById("viewer-next")
+.addEventListener("click",()=>showPhoto(currentPhoto+1));
+
+dialog.addEventListener("keydown",function(e){
+
+if(e.key === "ArrowRight"){
+e.preventDefault();
+showPhoto(currentPhoto+1);
+}
+
+if(e.key === "ArrowLeft"){
+e.preventDefault();
+showPhoto(currentPhoto-1);
+}
+
+});
+
+dialog.addEventListener("close",function(){
+viewerImage.removeAttribute("src");
+if(returnFocus)returnFocus.focus();
+});
+
 </script>
+
 </body>
 </html>
